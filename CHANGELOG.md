@@ -1,1 +1,2 @@
 - 2026-05-13: Refine gesture model notes
+- 2026-08-08: Refine gesture model notes
